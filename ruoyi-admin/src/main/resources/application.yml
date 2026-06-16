@@ -145,3 +145,8 @@ xss:
   excludes: /system/notice
   # 匹配链接
   urlPatterns: /system/*,/monitor/*,/tool/*
+
+#天气配置
+weather:
+  api:
+    key: 64b06e2abbd378fbfeb3ee02dd02242d
